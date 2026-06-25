@@ -1,0 +1,14 @@
+*.iml
+.idea/
+.gradle/
+.DS_Store
+/build/
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+
+*.jks
+
+.kotlin/
+lib-rhino-android/
